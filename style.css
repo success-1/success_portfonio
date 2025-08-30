@@ -1,0 +1,180 @@
+h1{
+    text-align: center;
+    font-size: 5.625rem;
+    color: #66bfbf;
+    font-family: "Sacramento", cursive;
+}
+.sy{
+    text-align: center;
+    font-size: 2.5rem;
+    color: #66bfbf;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 15px;
+}
+.topcloud{
+    margin-left: 1000px;
+    margin-top: -500px;
+}
+.bottomcloud{
+    margin-left: 200px;
+}
+.mountain{
+    margin-left: 300px;
+}
+.firstquarter{
+    background-color: #e4f9f5;
+}
+.angela{
+    margin-top: 100px;
+    margin-left: 550px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.fail{
+    color: #11999e;
+    margin-right: 50px;
+    font-weight:lighter;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+p{
+    text-align: center;
+    margin-right: 45px;
+}
+hr{
+     border: dotted #eaf6f6 6px;
+  border-bottom: none;
+  width: 4%;
+  margin: 10%;
+  margin-left: 605px;
+}
+.goat{
+    margin-right: 40px;
+    color: #66bfbf;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: lighter;
+}
+.oga{
+    margin-top: -220px;
+    margin-left: 550px;
+    color: #11999e;
+    font-family:"Montserrat", sans-serif ;
+}
+.mumu{
+    text-align: left;
+    margin-left: 550px;
+    display: inline-block;
+    font-size: 20px;
+}
+.cat{
+    margin-left: 300px;
+}
+.chilli{
+    margin-left: 350px;
+    height: 120px;
+    width: 120px;
+    margin-top: 100px;
+}
+.fool{
+    text-align: left;
+    margin-left: 550px;
+    display: inline-block;
+    font-size: 20px;
+}
+.bros{
+    margin-top: -120px;
+    margin-left: 550px;
+    color: #11999e;
+    font-family:"Montserrat", sans-serif ;
+}
+h3{
+    margin-left: 520px;
+    color: #11999e;
+}
+p{
+    margin-right: 15px;
+}
+.come{
+    background-color: #11999e;
+    margin-top: 60px;
+    text-align: center;
+}
+.footer-link{
+    color: skyblue;
+    text-decoration: none;
+    padding: 10px;
+}
+.contact-me{
+    text-align: center;
+
+}
+.contact-me > h3{
+    margin: auto;
+    text-align: center;
+}
+.contact-me > button{
+    background-color: #11999e;
+    padding: 20px;
+    font-size: large;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+.contact-me > button:hover{
+    background-color: white;
+}
+@media (max-width:800px){
+    h1{
+         font-size: 28px;
+    }
+    .sy{
+        font-size: 25px;
+    }
+    .topcloud{
+        margin-left: 340px;
+        width: 25%;
+    }
+    .bottomcloud{
+        margin-left: 10px;
+        width: 25%;
+    }
+    .mountain{
+        margin-left: 50px;
+        width: 80%;
+    }
+    .angela{
+        margin-left: 160px;
+        width: 150px;
+        height: 150px;
+    }
+    .fail{
+        margin-left: 40px;
+    }
+    .goat{
+        margin-left: 30px;
+    }
+    .cat{
+        margin-left: 120px;
+    }
+    .oga{
+        margin-left:30px;
+        margin-top: 40px;
+        text-align: center;
+    }
+    .mumu{
+        margin-left: 50px;
+    }
+    .chilli{
+        margin-left: 190px;
+        
+    }
+    .bros{
+        margin-left: 160px;
+        margin-top: 40px;
+
+    } 
+    .fool{
+        margin-left: 50px;
+    }
+}
